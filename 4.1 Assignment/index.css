@@ -1,0 +1,88 @@
+/* Ely Knowles, CSC102, Assignment 4.1, 10APR2026 */
+/* this controls background color of the page and text color outside of the buttons and aligns everything to the center */
+body
+{
+    background-color: rgb(1, 132, 255);
+    color: whitesmoke;
+    text-align: center;
+}
+/* this controls font of the header */
+h1
+{
+    font-family: Arial, Helvetica, sans-serif;
+}
+/* this creates a border around the contents of the container */
+#btnContainer
+{
+    /* inline-block forces border around contents rather than entire parent(line on page) */
+    display: inline-block;
+    text-align: center;
+    background-color: rgb(0, 99, 124);
+    /* a 2px wide solid black border with 10px R corners */
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 10px 20px; 
+}
+/* this formats the style of the start move button */
+#startMove
+{
+    /* inline-block allows button to be displayed on same line as stop button. */
+    /* this also defines the formatting of the button and its border */
+    display: inline-block;
+    margin: 0 auto;
+    background-color: grey;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 10px 20px;
+}
+/* this formats the style of the stop move button similar to the start move button*/
+#stopMove
+{
+    display: inline-block;
+    margin: 0 auto;
+    background-color: grey;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 10px 20px;
+}
+#startMove:hover /*this causes the "Ask Chuck to Move" button to change size, shape, color, and adds a border when the user hovers the mouse over the button*/ 
+{
+    background-color: rgb(0, 253, 76);
+    border-color: black;
+    border-radius: 25px;
+    /* this changes the pointer to a hand when hovering over the button */
+    cursor:pointer;
+    padding: 16px 32px;
+    transition-duration: 0.4s;
+}
+#stopMove:hover /*this causes the "Ask Chuck to Stop" button to change size, shape, color, and adds a border when the user hovers the mouse over the button*/ 
+{
+    background-color: red;
+    border-color: black;
+    border-radius: 25px;
+    /* this changes the pointer to a hand when hovering over the button */
+    cursor:pointer;
+    padding: 16px 32px;
+    transition-duration: 0.4s;
+}
+/* this alings chucks position to center under the buttons and controls font and text color */
+#msg
+{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: underline;
+}
+/* this controls the formating of the chuck meme */
+#imgChuck 
+{
+    /* this makes the image behave like a block */
+    display: none;
+    /* this centers the image with a 20px margin */
+    margin: 20px auto;
+    /* this creates a shadow effect around the image */
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+    /* this curves the "shadow box" to make it look smoother */
+    border-radius: 10px;
+    /* this is the time for the shadow to appear */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
